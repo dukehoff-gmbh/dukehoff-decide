@@ -17,7 +17,7 @@
     <properties>
         <!-- Models needs Java 25 and the incubating Vector API; the module is only built on JDK 25+ -->
         <maven.compiler.release>25</maven.compiler.release>
-        <models.version>0.5.12</models.version>
+        <models.version>0.5.23</models.version>
     </properties>
 
     <dependencies>
