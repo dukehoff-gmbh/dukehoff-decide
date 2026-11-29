@@ -491,6 +491,11 @@ Requires Java 21. Tests need no model; the live tests run only when `DUKEHOFF_DE
 
 Releasing: see [RELEASING.md](RELEASING.md).
 
+## Contributing
+
+Bug reports and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests need a signed
+contributor license agreement, once for all projects of Dukehoff GmbH.
+
 ## License
 
 [Apache License 2.0](LICENSE)
